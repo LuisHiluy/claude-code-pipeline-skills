@@ -1,6 +1,6 @@
 ---
 name: nb2-batch
-description: Batch-generate 2x2 contact sheet grids via the Nanobanana MCP for AI media pipelines. Handles prompt cleaning, reference images, parallel batches, and generation logging.
+description: Batch-generate 2x2 contact sheet grids via the Nanobanana MCP (Nano Banana / NB2 / Gemini Image) for AI media pipelines. Handles prompt cleaning, up to 3 reference images per call, parallel batch orchestration, and generation logging so prior runs inform new ones. Use whenever the user asks to "generate frames", "run NB2 batch", "regen scenes", "generate contact sheets", "make grid variants", "batch generate with nano banana", or needs parallel image generation for AI film or media production. Trigger this skill after prompt edits when new frames are needed, even if the user only says "regenerate those".
 ---
 
 # NB2 Batch Generation — 2x2 Contact Sheet Grids

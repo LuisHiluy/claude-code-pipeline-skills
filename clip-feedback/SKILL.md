@@ -1,15 +1,6 @@
 ---
 name: clip-feedback
-description: Analyze a video clip against its generation prompt. Checks canon rule violations, emotion/energy/world mismatches, quality issues, and suggests specific prompt fixes. Works with Veo, Seedance, Kling, or any source.
-triggers:
-  - check the clip
-  - check this clip
-  - clip feedback
-  - prompt feedback
-  - what's wrong with this clip
-  - analyze this clip
-  - compare clip to prompt
-  - why does this look wrong
+description: Analyze an AI-generated video clip against the prompt that produced it. Detects canon rule violations, emotion/energy/world mismatches, palette drift, and quality issues, then suggests specific prompt fixes to improve the next generation. Use whenever the user has a Veo, Seedance, Kling, Runway, or other AI-generated clip and asks "why does this look wrong", "check the clip", "check this clip", "prompt feedback", "analyze this clip", "compare clip to prompt", or anytime a video was generated from a prompt and needs iteration. Trigger this skill even when the user casually asks "is this good" about an AI clip — prompt vs reality analysis is the job.
 ---
 
 # Clip Feedback — Prompt Intent vs Reality

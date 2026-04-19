@@ -1,6 +1,6 @@
 ---
 name: verify
-description: Use when checking if a generated image frame meets quality thresholds, after generating images, or when user says "verify", "check quality", "CLIP score", or "does this pass"
+description: Run CLIP-based quality scoring on AI-generated image frames against configurable thresholds. Returns a GOOD / PASS / FAIL verdict with per-metric breakdown (prompt match, character similarity, palette match, composite). Use whenever the user generates an AI frame and needs objective quality feedback, says "verify", "check quality", "CLIP score", "does this pass", "score this frame", "is this good enough", or is iterating on an AI image pipeline. Trigger this skill as the quality gate between generation and the next step in any AI media loop.
 ---
 
 # Verify — AI Frame Quality Gate

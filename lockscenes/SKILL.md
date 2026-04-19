@@ -1,6 +1,6 @@
 ---
 name: lockscenes
-description: Use when entering final assembly to prevent accidental edits to approved files. Invoke with /lockscenes to activate write protection via Claude Code PreToolUse hooks.
+description: On-demand write protection for approved files during final assembly, implemented via Claude Code PreToolUse hooks — a rare working example of hook-based file guards. Use when the user enters a final-assembly phase, wants to freeze approved work, or says "lock scenes", "protect these files", "freeze approved", "/lockscenes", "add a write guard", or asks how to temporarily block edits during a critical phase. Trigger this skill whenever the user needs temporary, scoped file-level guards without restructuring the repo.
 disable-model-invocation: true
 hooks:
   PreToolUse:

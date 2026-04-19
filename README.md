@@ -33,7 +33,9 @@ Skills auto-register. Use via their triggers or invoke explicitly.
 
 These skills were forged during production of an AI-generated feature film. They reflect real constraints: cost, quality gates, and the need for autonomous iteration loops that don't burn credits. Each one is production-tested, not a demo.
 
-All skills follow Claude Code's skill spec: `SKILL.md` with YAML frontmatter, optional `scripts/` and `reference/` folders.
+Scripts are reference implementations. The `CONFIG` section at the top of each script is where you adapt paths, thresholds, and project-specific names. Rules and thresholds are the obvious knobs, not the structure.
+
+All skills follow Claude Code's skill spec: `SKILL.md` with YAML frontmatter, optional `scripts/` and `reference/` folders. Descriptions are written to be explicit about when to trigger — the primary mechanism Claude uses to decide whether to consult the skill.
 
 ## License
 

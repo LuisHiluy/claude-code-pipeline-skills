@@ -1,6 +1,6 @@
 ---
 name: go-loop
-description: Close the AI media iteration loop. Generate → verify via quality gate → auto-regen items below threshold → build composite → commit → notify. Invoke as "/go-loop" after any generation batch. Applies Boris Cherny's /go pattern to AI media pipelines. Use when user says "go", "ship it", "close the loop", or after a batch regen.
+description: Close the AI media iteration loop autonomously. Generate → verify via quality gate → auto-regen items below threshold → build composite → commit → notify. Use whenever the user finishes a generation batch, says "go", "go loop", "ship it", "close the loop", "run the loop", or asks to automate the generate-verify-regen-commit cycle for AI images or video. Even when the user just says "finish this batch", "we're done generating", or appends /go-loop to any prompt, trigger this skill to close the loop properly without babysitting. Applies Boris Cherny's /go pattern to AI media pipelines.
 ---
 
 # /go-loop — Iteration Loop Closer

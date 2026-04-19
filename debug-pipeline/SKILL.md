@@ -1,6 +1,6 @@
 ---
 name: debug-pipeline
-description: Use when generation jobs fail, worker errors appear, items come back wrong, review tools are broken, or any AI media pipeline component is not working
+description: Structured diagnostic runbook for broken AI media pipelines. Walks through symptom → root cause → fix for generator auth failures, stale worker locks, review-app crashes, MCP auth errors, rate limits, and corrupted state files. Use whenever generation jobs fail, workers stop picking up tasks, generated output looks wrong, review tools break, MCP servers error, or any multi-component failure happens in an AI media pipeline. Trigger on "debug the pipeline", "generation is broken", "worker not running", "review app down", "why is this failing", "what's wrong with the pipeline", or anytime the user reports a symptom without yet knowing the root cause.
 ---
 
 # Debug Pipeline — AI Media Runbook
