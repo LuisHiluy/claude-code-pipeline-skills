@@ -1,0 +1,10 @@
+.DS_Store
+Icon?
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.env
+.env.local
+*.log
+runs/
